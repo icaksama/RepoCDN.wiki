@@ -1,4 +1,4 @@
-Add in `<head>` section:
+Add once in `<head>` section on Homepage:
 ```jsonld
 <script type='application/ld+json'>
           {
