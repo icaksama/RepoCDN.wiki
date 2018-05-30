@@ -4,6 +4,8 @@ Add once in `<head>` section hompage:
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "<data:blog.homepageUrl/>#organization",
+  "name": "<data:blog.title/>",
   "url": "<data:blog.homepageUrl/>",
   "sameAs": [
     "https://www.facebook.com/ATOOMLite.Center/",
@@ -13,9 +15,12 @@ Add once in `<head>` section hompage:
     "https://www.youtube.com/icaksamadotcom",
     "https://twitter.com/ATOOMLite/"
   ],
-  "@id": "<data:blog.homepageUrl/>#organization",
-  "name": "<data:blog.title/>",
-  "logo": "https://raw.githubusercontent.com/icaksama/RepoCDN/master/WebLogo/xFoodish.png"
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://raw.githubusercontent.com/icaksama/RepoCDN/master/WebLogo/<data:blog.title/>-Organization.jpg",
+    "width": 600,
+    "height": 60
+  }
 }
 </script>
 ```
